@@ -1,4 +1,4 @@
-"""Ghép toàn bộ các bước thành một pipeline (tương ứng chạy notebook từ trên xuống)."""
+"""Ghép toàn bộ các bước thành một pipeline."""
 from __future__ import annotations
 
 import os

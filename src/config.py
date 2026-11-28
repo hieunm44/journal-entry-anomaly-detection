@@ -1,4 +1,4 @@
-"""Cấu hình trung tâm: mọi tham số chính nằm ở đây (tương ứng ô 0.2 của notebook)."""
+"""Cấu hình trung tâm: mọi tham số chính nằm ở đây."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -46,7 +46,7 @@ FEATURE_LABELS = {
 
 @dataclass
 class Config:
-    """Tham số chạy pipeline. Giá trị mặc định = giá trị trong notebook gốc."""
+    """Tham số chạy pipeline."""
 
     data_path: str = "data/upcm_org.xlsx"
     out_dir: str = "outputs"
@@ -60,4 +60,4 @@ class Config:
     run_eval: bool = True    # BƯỚC 6 (chậm)
     run_shap: bool = True    # BƯỚC 8 (chậm); tắt → dùng lý do "proxy"
     save_figures: bool = True
-    out_xlsx: str = "v3_1_anomaly_report.xlsx"
+    out_xlsx: str = "anomaly_report.xlsx"

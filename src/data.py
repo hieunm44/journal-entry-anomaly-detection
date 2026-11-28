@@ -1,11 +1,10 @@
 """BƯỚC 1 — Nạp và làm sạch dữ liệu."""
 from __future__ import annotations
 
-import numpy as np  # noqa: F401  (giữ để đồng bộ với notebook)
 import pandas as pd
 
 # pandas 3 đổi cách .astype(str) xử lý ô trống (giữ NaN thay vì chữ "nan") → kết quả sẽ khác.
-# Đưa pandas về cách xử lý của pandas 2 (bản code gốc được viết và chạy ra kết quả như vậy).
+# Đưa pandas về cách xử lý của pandas 2 (kết quả được kiểm chứng với hành vi này).
 if int(pd.__version__.split(".")[0]) >= 3:
     pd.set_option("future.infer_string", False)
 
