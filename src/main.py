@@ -9,7 +9,7 @@ from pipeline import run
 
 def main(argv=None) -> None:
     d = Config()
-    p = argparse.ArgumentParser(prog="fraud-detection",
+    p = argparse.ArgumentParser(prog="journal-entry-anomaly-detection",
                                 description="Phát hiện bút toán bất thường trong sổ nhật ký (UPCM).")
     p.add_argument("--data", default=d.data_path, help="đường dẫn file Excel đầu vào")
     p.add_argument("--out", default=d.out_dir, help="thư mục xuất kết quả")

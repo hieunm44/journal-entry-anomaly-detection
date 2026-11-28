@@ -1,4 +1,4 @@
-# Fraud Detection — Phát hiện bút toán bất thường trong sổ nhật ký (UPCM)
+# Journal Entry Anomaly Detection — Phát hiện bút toán bất thường trong sổ nhật ký (UPCM)
 
 Pipeline phát hiện **bút toán bất thường** (không phải kết luận gian lận) trên sổ nhật ký kế toán `upcm_org.xlsx`
 (4.218 dòng, 07–11/2022), rồi chọn **mẫu kiểm toán** để kiểm toán viên xem xét.
@@ -32,7 +32,7 @@ Mẫu kiểm toán gồm: **L1** toàn bộ bút toán ≥ 3/4 phiếu; **L2** s
 ## 2. Cấu trúc thư mục
 
 ```
-fraud-detection/
+journal-entry-anomaly-detection/
 ├── README.md
 ├── requirements.txt          # phiên bản tối thiểu
 ├── requirements-lock.txt     # phiên bản chính xác đã kiểm chứng
@@ -62,7 +62,7 @@ fraud-detection/
 Yêu cầu: Python ≥ 3.10 (đã chạy ở 3.13.11, Linux). Không cần GPU — Autoencoder rất nhỏ, chạy CPU.
 
 ```bash
-git clone <repo-url> fraud-detection && cd fraud-detection
+git clone <repo-url> journal-entry-anomaly-detection && cd journal-entry-anomaly-detection
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 
 # Cách A — đúng phiên bản đã kiểm chứng (khuyến nghị để tái lập số liệu)
