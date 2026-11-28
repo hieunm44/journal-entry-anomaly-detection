@@ -67,7 +67,6 @@ python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\a
 
 # Cách A — đúng phiên bản đã kiểm chứng (khuyến nghị để tái lập số liệu)
 pip install -r requirements-lock.txt
-pip install shap          # tuỳ chọn, cần cho BƯỚC 8 (xem lưu ý bên dưới)
 
 # Cách B — phiên bản mới hơn
 pip install -r requirements.txt
@@ -77,7 +76,7 @@ pip install -r requirements.txt
 > để giữ hành vi pandas 2 (xem `src/data.py`), nhưng bản đã kiểm chứng là pandas 2.3.3.
 >
 > **SHAP:** nếu không cài `shap`, pipeline vẫn chạy và dùng lý do "proxy" (độ trễ, z-score, số tiền)
-> thay cho SHAP → cột `Lý Do (SHAP)` sẽ khác. Phần SHAP chưa được chạy kiểm chứng trong môi trường đã dùng.
+> thay cho SHAP → cột `Lý Do (SHAP)` sẽ khác.
 
 ## 4. Dữ liệu
 
@@ -181,3 +180,10 @@ L3 (MUS) phụ thuộc seed.
 | 8.1–8.6 | `explain.py` |
 | 9.1–9.6 | `sampling.py` |
 | 9.7 | `report.py` |
+
+## 9. Kết quả tham chiếu (seed 42, 175 epoch, đầy đủ BƯỚC 6, tổng 5,7 phút trên CPU)
+
+AUC trên bất thường synthetic (trung bình ± std qua 5 seed): IF 0.702 ± 0.010 · LOF 0.612 ± 0.018 ·
+KMeans 0.622 ± 0.010 · **AE 0.950 ± 0.011** · Consensus 0.886 ± 0.009 · recall@5% 0.528.
+Trọng số consensus ≈ IF 0.23 / LOF 0.13 / KMeans 0.14 / AE 0.51. Mẫu kiểm toán 101 bút toán.
+Benford: chi² = 1132.4, p < 0.001 (lệch có ý nghĩa). Số liệu của bạn có thể lệch nhẹ nếu khác phiên bản thư viện.

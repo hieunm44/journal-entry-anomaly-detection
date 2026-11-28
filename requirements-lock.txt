@@ -6,4 +6,5 @@ scikit-learn==1.8.0
 torch==2.9.1
 matplotlib==3.10.8
 openpyxl==3.1.5
+shap==0.54.1          # tuỳ chọn: thiếu thì lý do dùng "proxy"
 pytest==9.0.2
