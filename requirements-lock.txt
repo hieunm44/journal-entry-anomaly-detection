@@ -1,0 +1,9 @@
+# Phiên bản đã dùng để kiểm chứng (Python 3.13.11, Linux)
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.17.0
+scikit-learn==1.8.0
+torch==2.9.1
+matplotlib==3.10.8
+openpyxl==3.1.5
+pytest==9.0.2

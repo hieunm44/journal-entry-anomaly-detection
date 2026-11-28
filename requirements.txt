@@ -1,0 +1,9 @@
+numpy>=2.0
+pandas>=2.2,<3        # pandas 3 đổi cách xử lý ô trống khi .astype(str); code đã có cờ tương thích nhưng bản đã kiểm chứng là 2.3.x
+scipy>=1.13
+scikit-learn>=1.5
+torch>=2.4
+matplotlib>=3.9
+openpyxl>=3.1
+shap>=0.46            # tuỳ chọn: thiếu thì lý do bất thường dùng "proxy"
+pytest>=8             # chỉ để chạy tests

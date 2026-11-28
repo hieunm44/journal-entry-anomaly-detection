@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+# Dữ liệu kế toán thật — KHÔNG commit (xem README)
+data/*
+!data/.gitkeep
+# Kết quả chạy
+outputs/*
+!outputs/.gitkeep
